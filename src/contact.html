@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact | Stained Glass by Michelle</title>
+    <link rel="stylesheet" href="./styles/main.css" />
+    <!-- Alternative light theme (optional) -->
+    <!-- <link rel="stylesheet" href="./styles/main-light.css" /> -->
+    <script src="./scripts/main.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header" role="banner">
+      <div class="container header-inner">
+        <a class="brand" href="./index.html" aria-label="Homepage">
+          <span class="brand-mark" aria-hidden="true">◆</span>
+          <span class="brand-name">Stained Glass by <span class="brand-accent">Michelle</span></span>
+        </a>
+        <nav class="site-nav" aria-label="Primary navigation">
+          <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+            <span class="nav-toggle__label">Menu</span>
+            <span class="nav-toggle__icon" aria-hidden="true"></span>
+          </button>
+          <ul id="primary-nav" class="nav-list">
+            <li><a class="nav-link" href="./index.html">Home</a></li>
+            <li><a class="nav-link" href="./products.html">Products</a></li>
+            <li><a class="nav-link" href="./about.html">About</a></li>
+            <li><a class="nav-link is-active" href="./contact.html" aria-current="page">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="site-main" tabindex="-1">
+      <section class="section" aria-labelledby="contact-title">
+        <div class="container">
+          <div class="section-head">
+            <h1 id="contact-title" class="section-title">Contact</h1>
+            <p class="section-subtitle">Get in touch with Michelle</p>
+          </div>
+          <form class="contact-form" action="#" method="post" novalidate>
+            <div class="form-field">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" required />
+            </div>
+            <div class="form-field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" required />
+            </div>
+            <div class="form-field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" required></textarea>
+            </div>
+            <button class="btn btn-primary" type="submit" disabled aria-disabled="true">Send message</button>
+            <p style="margin-top:0.5em; color: var(--muted); font-size: 0.9rem;">
+              This form is a static placeholder; in a future version it will submit to a real backend.
+            </p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p class="footer-brand">
+          <span aria-hidden="true">◆</span> Stained Glass by <strong>Michelle</strong>
+        </p>
+        <p class="footer-meta">
+          <a class="footer-link" href="./contact.html">Contact</a>
+          <span aria-hidden="true">·</span>
+          <a class="footer-link" href="./about.html">About</a>
+        </p>
+        <p class="footer-small">© <span id="year"></span> Michelle. Handmade with care.</p>
+      </div>
+    </footer>
+  </body>
+</html>

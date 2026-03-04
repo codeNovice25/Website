@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>About | Stained Glass by Michelle</title>
+    <link rel="stylesheet" href="./styles/main.css" />
+    <!-- Alternative light theme (optional) -->
+    <!-- <link rel="stylesheet" href="./styles/main-light.css" /> -->
+    <script src="./scripts/main.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header" role="banner">
+      <div class="container header-inner">
+        <a class="brand" href="./index.html" aria-label="Homepage">
+          <span class="brand-mark" aria-hidden="true">◆</span>
+          <span class="brand-name">Stained Glass by <span class="brand-accent">Michelle</span></span>
+        </a>
+        <nav class="site-nav" aria-label="Primary navigation">
+          <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+            <span class="nav-toggle__label">Menu</span>
+            <span class="nav-toggle__icon" aria-hidden="true"></span>
+          </button>
+          <ul id="primary-nav" class="nav-list">
+            <li><a class="nav-link" href="./index.html">Home</a></li>
+            <li><a class="nav-link" href="./products.html">Products</a></li>
+            <li><a class="nav-link is-active" href="./about.html" aria-current="page">About</a></li>
+            <li><a class="nav-link" href="./contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="site-main" tabindex="-1">
+      <section class="section" aria-labelledby="about-title">
+        <div class="container">
+          <div class="section-head">
+            <h1 id="about-title" class="section-title">About Michelle</h1>
+            <p class="section-subtitle">Crafting stained‑glass art from Bluffton, South Carolina.</p>
+          </div>
+          <p>
+            Michelle creates small‑batch, handmade stained‑glass pieces inspired by the Lowcountry's
+            coastal beauty. Each item is cut, foiled and soldered by hand using traditional
+            techniques. This page will soon share more of her story and process.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p class="footer-brand">
+          <span aria-hidden="true">◆</span> Stained Glass by <strong>Michelle</strong>
+        </p>
+        <p class="footer-meta">
+          <a class="footer-link" href="./contact.html">Contact</a>
+          <span aria-hidden="true">·</span>
+          <a class="footer-link" href="./about.html">About</a>
+        </p>
+        <p class="footer-small">© <span id="year"></span> Michelle. Handmade with care.</p>
+      </div>
+    </footer>
+  </body>
+</html>

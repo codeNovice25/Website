@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "title": "Prism Bloom Sun Catcher",
+    "category": "Sun catchers",
+    "description": "A jewel‑toned sun catcher featuring geometric petals, hand soldered from coloured glass.",
+    "price": 65,
+    "dimensions": "6 in diameter",
+    "image": "prism-bloom.jpg"
+  },
+  {
+    "id": 2,
+    "title": "Winter Star Ornament",
+    "category": "Ornaments",
+    "description": "A shimmering star ornament cut from iridescent glass and finished with ribbon for hanging.",
+    "price": 45,
+    "dimensions": "4 in diameter",
+    "image": "winter-star.jpg"
+  },
+  {
+    "id": 3,
+    "title": "Garden Light Mini Panel",
+    "category": "Panels",
+    "description": "A freestanding panel with botanical motifs, perfect for adding colour to a shelf or windowsill.",
+    "price": 80,
+    "dimensions": "5 × 7 in",
+    "image": "garden-light.jpg"
+  }
+]
